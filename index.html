@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skinessence | Professional Skin Care Clinic & Consultations</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .glow-effect:hover {
+            box-shadow: 0 0 20px rgba(190, 150, 110, 0.3);
+        }
+    </style>
+</head>
+
+<body class="bg-[#faf8f5] text-[#332f2b] font-sans antialiased">
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-40 bg-[#faf8f5]/90 backdrop-blur-md border-b border-[#e6dfd5]">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-serif tracking-widest text-[#5c4d3c] font-bold">SKINESSENCE</div>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium tracking-wide uppercase text-[#736451]">
+                <a href="#about" class="hover:text-[#b89774] transition">About</a>
+                <a href="#services" class="hover:text-[#b89774] transition">Treatments</a>
+                <a href="#contact" class="hover:text-[#b89774] transition">Location</a>
+            </nav>
+            <button onclick="openModal()"
+                class="bg-[#5c4d3c] text-[#faf8f5] px-5 py-2.5 rounded-sm text-sm font-semibold tracking-wide hover:bg-[#736451] transition">
+                Book Consultation
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+        <div class="space-y-6">
+            <span class="text-xs uppercase tracking-widest font-bold text-[#b89774]">Welcome to Skinessence
+                Agbowo</span>
+            <h1 class="text-4xl md:text-5xl font-serif text-[#3a3126] leading-tight">
+                Reveal your skin's natural, healthy radiance.
+            </h1>
+            <p class="text-[#665e54] leading-relaxed">
+                Experience premium, dermatologist-inspired skin consultations and aesthetic treatments tailored
+                perfectly to your unique skin profile.
+            </p>
+            <div class="pt-4 flex flex-col sm:flex-row gap-4">
+                <button onclick="openModal()"
+                    class="bg-[#b89774] text-white px-8 py-3.5 rounded-sm font-medium tracking-wide hover:bg-[#9c7d59] transition shadow-md shadow-[#b89774]/20 text-center">
+                    Schedule Your Visit
+                </button>
+                <a href="#services"
+                    class="border border-[#b89774] text-[#b89774] px-8 py-3.5 rounded-sm font-medium tracking-wide hover:bg-[#b89774]/5 transition text-center">
+                    Explore Treatments
+                </a>
+            </div>
+        </div>
+        <div
+            class="relative bg-[#e6dfd5] h-80 md:h-[450px] rounded-lg overflow-hidden shadow-inner flex items-center justify-center">
+            <!-- Luxury minimalist design background -->
+            <div class="absolute inset-0 bg-gradient-to-tr from-[#dfd6c8] to-[#f5f1ea]"></div>
+            <div class="relative text-center p-8 space-y-2">
+                <span class="text-7xl">✨</span>
+                <p class="font-serif italic text-xl text-[#5c4d3c]">Premium Skin Clinic</p>
+                <p class="text-xs uppercase tracking-widest text-[#8c7e6c]">Agbowo, Ibadan</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Features / Trust Section -->
+    <section id="about" class="bg-[#f0ece5] py-16 border-y border-[#e6dfd5]">
+        <div class="max-w-6xl mx-auto px-6 grid sm:grid-cols-3 gap-8 text-center">
+            <div class="space-y-2 p-4">
+                <div class="text-3xl text-[#b89774]">⭐ 5.0</div>
+                <h3 class="font-serif font-bold text-[#3a3126]">Top-Rated Care</h3>
+                <p class="text-sm text-[#665e54]">Consistently trusted by our clients for exceptional results.</p>
+            </div>
+            <div class="space-y-2 p-4 border-y sm:border-y-0 sm:border-x border-[#e6dfd5]">
+                <div class="text-3xl text-[#b89774]">🔬</div>
+                <h3 class="font-serif font-bold text-[#3a3126]">Expert Analysis</h3>
+                <p class="text-sm text-[#665e54]">Detailed routine and product ingredient mapping for your skin type.
+                </p>
+            </div>
+            <div class="space-y-2 p-4">
+                <div class="text-3xl text-[#b89774]">📅</div>
+                <h3 class="font-serif font-bold text-[#3a3126]">Seamless Bookings</h3>
+                <p class="text-sm text-[#665e54]">No stressful phone queues—select your preferred date online.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Treatment Services Section -->
+    <section id="services" class="max-w-6xl mx-auto px-6 py-20">
+        <div class="text-center max-w-xl mx-auto space-y-3 mb-16">
+            <h2 class="text-3xl font-serif text-[#3a3126]">Our Treatment Menu</h2>
+            <div class="w-12 h-0.5 bg-[#b89774] mx-auto"></div>
+            <p class="text-sm text-[#665e54]">Every treatment is customized dynamically following an analysis of your
+                skin goals.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Service 1 -->
+            <div class="bg-white border border-[#e6dfd5] p-8 rounded-sm space-y-4 glow-effect transition duration-300">
+                <div
+                    class="w-12 h-12 bg-[#faf8f5] border border-[#e6dfd5] rounded-full flex items-center justify-center text-xl">
+                    🧴</div>
+                <h3 class="text-xl font-serif text-[#3a3126] font-bold">Advanced Skin Consultation</h3>
+                <p class="text-sm text-[#665e54] leading-relaxed">
+                    A comprehensive evaluation of your current skin barrier health, lifestyle mapping, and a custom home
+                    skincare regimen curation.
+                </p>
+                <div class="pt-2 font-serif text-[#b89774] font-semibold text-lg">Detailed Assessment</div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="bg-white border border-[#e6dfd5] p-8 rounded-sm space-y-4 glow-effect transition duration-300">
+                <div
+                    class="w-12 h-12 bg-[#faf8f5] border border-[#e6dfd5] rounded-full flex items-center justify-center text-xl">
+                    ✨</div>
+                <h3 class="text-xl font-serif text-[#3a3126] font-bold">Deep Cleansing & Facials</h3>
+                <p class="text-sm text-[#665e54] leading-relaxed">
+                    Targeted pore extractions, hydration replenishment, and gentle exfoliation treatments designed to
+                    refresh stressed skin.
+                </p>
+                <div class="pt-2 font-serif text-[#b89774] font-semibold text-lg">Rejuvenating Session</div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="bg-white border border-[#e6dfd5] p-8 rounded-sm space-y-4 glow-effect transition duration-300">
+                <div
+                    class="w-12 h-12 bg-[#faf8f5] border border-[#e6dfd5] rounded-full flex items-center justify-center text-xl">
+                    🛡️</div>
+                <h3 class="text-xl font-serif text-[#3a3126] font-bold">Hyperpigmentation & Acne</h3>
+                <p class="text-sm text-[#665e54] leading-relaxed">
+                    Specialized corrective programs focused safely on fading stubborn dark spots, blemishes, and
+                    preventing future clinic breakouts.
+                </p>
+                <div class="pt-2 font-serif text-[#b89774] font-semibold text-lg">Targeted Therapy</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location / Footer Section -->
+    <footer id="contact" class="bg-[#3a3126] text-[#e6dfd5] py-16">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 border-b border-[#5c4d3c] pb-12">
+            <div class="space-y-4">
+                <h3 class="text-2xl font-serif tracking-widest text-white font-bold">SKINESSENCE</h3>
+                <p class="text-sm text-[#bcaf9f] max-w-sm">
+                    Providing top-tier aesthetic and skincare treatments designed to elevate your personal confidence.
+                </p>
+                <p class="text-xs text-[#8c7e6c] pt-4">
+                    &copy; 2026 Skinessence. Designed by Richie Tech.
+                </p>
+            </div>
+            <div class="space-y-4 text-sm">
+                <h4 class="font-bold text-white uppercase tracking-wider text-xs">Visit Our Clinic</h4>
+                <p class="text-[#bcaf9f]">
+                    Store 78, Amure, Shopping Complex,<br>
+                    Agbowo, Ibadan, Oyo State
+                </p>
+                <h4 class="font-bold text-white uppercase tracking-wider text-xs pt-4">Opening Hours</h4>
+                <p class="text-[#bcaf9f]">Open Daily: Closes 8:00 PM</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal Structure -->
+    <div id="bookingModal"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm hidden p-4">
+        <div class="bg-white w-full max-w-md rounded-sm shadow-xl p-6 relative border border-[#e6dfd5] space-y-4">
+            <button onclick="closeModal()"
+                class="absolute top-4 right-4 text-xl text-[#8c7e6c] hover:text-black transition">&times;</button>
+
+            <div class="space-y-1">
+                <h3 class="text-xl font-serif text-[#3a3126] font-bold">Request a Consultation</h3>
+                <p class="text-xs text-[#665e54]">Fill in your parameters below to coordinate your visit slots.</p>
+            </div>
+
+            <form class="space-y-4 pt-2">
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-[#736451] mb-1">Full
+                        Name</label>
+                    <input type="text" placeholder="Your Name"
+                        class="w-full border border-[#e6dfd5] p-2.5 text-sm rounded-sm focus:outline-none focus:border-[#b89774]"
+                        required>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-[#736451] mb-1">WhatsApp
+                        Number</label>
+                    <input type="tel" placeholder="e.g., 07065733746"
+                        class="w-full border border-[#e6dfd5] p-2.5 text-sm rounded-sm focus:outline-none focus:border-[#b89774]"
+                        required>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-[#736451] mb-1">Preferred
+                        Treatment</label>
+                    <select
+                        class="w-full border border-[#e6dfd5] p-2.5 text-sm rounded-sm focus:outline-none focus:border-[#b89774]">
+                        <option>General Skin Consultation</option>
+                        <option>Deep Cleansing Facial</option>
+                        <option>Acne & Hyperpigmentation Program</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-[#736451] mb-1">Target
+                        Date</label>
+                    <input type="date"
+                        class="w-full border border-[#e6dfd5] p-2.5 text-sm rounded-sm focus:outline-none focus:border-[#b89774]"
+                        required>
+                </div>
+                <button type="button" onclick="submitForm()"
+                    class="w-full bg-[#5c4d3c] text-white p-3 rounded-sm text-sm font-semibold tracking-wide hover:bg-[#736451] transition pt-3">
+                    Submit Booking Request
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Interactive Scripting -->
+    <script>
+        const modal = document.getElementById('bookingModal');
+
+        function openModal() {
+            modal.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+        }
+
+        function submitForm() {
+            alert('Booking request simulated! This parameters data can connect directly to your admin database dashboard backend panel.');
+            closeModal();
+        }
+
+        // Close modal if background is clicked
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+
+</html>
