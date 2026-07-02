@@ -54,14 +54,14 @@
                 </a>
             </div>
         </div>
-        <div
-            class="relative bg-[#e6dfd5] h-80 md:h-[450px] rounded-lg overflow-hidden shadow-inner flex items-center justify-center">
-            <!-- Luxury minimalist design background -->
-            <div class="absolute inset-0 bg-gradient-to-tr from-[#dfd6c8] to-[#f5f1ea]"></div>
-            <div class="relative text-center p-8 space-y-2">
-                <span class="text-7xl">✨</span>
-                <p class="font-serif italic text-xl text-[#5c4d3c]">Premium Skin Clinic</p>
-                <p class="text-xs uppercase tracking-widest text-[#8c7e6c]">Agbowo, Ibadan</p>
+        <!-- Updated Image Container -->
+        <div class="relative h-80 md:h-[450px] rounded-lg overflow-hidden shadow-md border border-[#e6dfd5]">
+            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&q=80&w=800"
+                alt="Healthy, glowing skin concept" class="w-full h-full object-cover" />
+            <div
+                class="absolute bottom-4 left-4 bg-white/80 backdrop-blur-sm px-4 py-2 rounded-sm border border-[#e6dfd5]">
+                <p class="font-serif italic text-sm text-[#5c4d3c]">Premium Skin Clinic</p>
+                <p class="text-[10px] uppercase tracking-widest text-[#8c7e6c]">Agbowo, Ibadan</p>
             </div>
         </div>
     </section>
@@ -232,7 +232,6 @@
             closeModal();
         }
 
-        // Close modal if background is clicked
         window.onclick = function (event) {
             if (event.target == modal) {
                 closeModal();
